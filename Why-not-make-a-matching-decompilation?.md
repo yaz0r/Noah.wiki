@@ -1,5 +1,3 @@
-# Why not make a matching decompilation?
-
 ## Definition of a matching decompilation
 A matching decompilation means that the code can be recompiled to match the original executable byte for byte. Matching decompilations have the benefits to prevent bugs to be introduced in the decompilation process.
 
@@ -47,4 +45,4 @@ Instead this project opted for a non-matching decompilation, freeing itself from
 * Code was written with type-safety in mind from the start, and prevents out of bound access by using bounded container. The code also compile with Asan (address sanitizer) to catch other memory issues.
 * The code here can run on Windows/Linux with different graphic api even while the decompilation isn't fully completed. Mac hasn't specifically been tested, but isn't expected to be a huge lift.
 
-Now it is easier to introduce bugs and divergence of behavior in this type of non-matching decompilation, as there is no safety net that compare the generated code to the original. For that reason, a validation mechanism was developed to catch those divergences and bugs.
+Now, it is easier to introduce bugs and divergence of behavior in this type of non-matching decompilation, as there is no safety net that compare the generated code to the original. For that reason, a validation mechanism was developed to catch those divergences and bugs.
